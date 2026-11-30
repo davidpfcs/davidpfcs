@@ -9,7 +9,7 @@
    - Build, break, and fix things in self-hosted labs to learn and keep improving.
    - I’m a self-taught learner, and I also value formal education when needed.
 
-## 🌱Education and Certifications
-   - Graduated from the Cybersecurity Professional Program at the University of Nevada, Las Vegas.
-   - Successfully completed the CompTIA Security+ exam and passed.
-<a href="https://www.credly.com/badges/0e809f67-59a5-4c54-b061-b574183ed4ab/public_url"><img src="./S+.png" alt="CompTIA Security+" width="180"></a>
+## 🌱 Education and Certifications
+
+- Graduated from the Cybersecurity Professional Program at the University of Nevada, Las Vegas.
+- Successfully completed the CompTIA Security+ exam and passed. <a href="https://www.credly.com/badges/0e809f67-59a5-4c54-b061-b574183ed4ab/public_url"><img src="./S+.png" alt="CompTIA Security+" width="120"></a>

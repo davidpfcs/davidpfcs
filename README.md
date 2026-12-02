@@ -48,3 +48,17 @@ Audit 4/1/2026 to 8/1/2026 Local Restaurant.
 Audit and it service provider Local DayCare
 (waiting for update)
 Personal Lab.
+
+## 🧪 My Home Lab.
+
+### 🖥️ Systems & Servers
+
+### 🌐 Network & Security
+
+### 🛡️ SIEM / SOC
+
+### 💾 Compute & Storage
+
+### 🔍 Endpoint Security (EDR)
+
+### ⚔️ Adversary Simulation & Detection

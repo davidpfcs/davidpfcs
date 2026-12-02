@@ -21,7 +21,7 @@
 <a href="https://credsverse.com/credentials/7115399a-48c9-49d9-b84b-609e874c6bff?preview=1"><img src="./img/infra.png" alt="Designing your Cybersecurity Infrastructure" width="120" height="120"></a>
 <a href="https://credsverse.com/credentials/514081e6-82b4-4fd9-9554-857b4a7b2cf4?preview=1"><img src="./img/eh.png" alt="Social Engineering and Ethical Hacking" width="120" height="120"></a>
 <a href="https://credsverse.com/credentials/94bb288f-b1b6-4c0b-8e98-dd2874c12487?preview=1"><img src="./img/th.png" alt="Threat Hunting and Intelligence" width="120" height="120"></a>
-<img src="./iron.png" alt="TDX Arena IR Expert" width="120"></a>
+<img src="./img/iron.png" alt="TDX Arena IR Expert" width="120"></a>
 
 ## 🌱PROFESSIONAL PROJECTS AND EXPERIENCE
 - Networking project in packet tracer

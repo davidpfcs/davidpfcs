@@ -50,7 +50,7 @@ Audit and it service provider Local DayCare
 Personal Lab.
 
 ## 🧪 My Home Lab.
-### This repository contains projects from my personal lab. I’ll show you how to deploy and maintain various services, along with some interesting ways to use them.I’ll continue adding new projects as my lab grows.
+### This section contains information about the projects and repositories in my personal lab. I’ll show you how to deploy and maintain various services, along with some interesting ways to use them.I’ll continue adding new projects as my lab grows.
 
 ### 🖥️ Systems & Servers
 

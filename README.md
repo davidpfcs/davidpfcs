@@ -53,13 +53,19 @@ Personal Lab.
 ### This section contains information about the projects and repositories in my personal lab. I’ll show you how to deploy and maintain various services, along with some interesting ways to use them.I’ll continue adding new projects as my lab grows.
 
 ### 🖥️ Systems & Servers
+- The lab's computers, operating systems, and virtual machines.
 
 ### 🌐 Network & Security
+- Networking, segmentation, and security controls.  
 
 ### 🛡️ SIEM / SOC
+- Wazuh, event collection, alerts, and monitoring.  
 
 ### 💾 Compute & Storage
+- Hardware, virtualization, disks, and storage.  
 
 ### 🔍 Endpoint Security (EDR)
+- Protection and monitoring for the lab's computers.  
 
 ### ⚔️ Adversary Simulation & Detection
+- Controlled attack simulations and how the lab detected them.  
